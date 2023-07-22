@@ -45,3 +45,5 @@ app.*.map.json
 windows
 macos
 build
+config.bat
+node_modules
